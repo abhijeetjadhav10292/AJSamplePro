@@ -140,5 +140,12 @@ function calc(){const m=$('method').value,v=vals(),out=$('out');try{const r=M[m]
  }catch(e){out.innerHTML=`<div class="card err"><b>Cannot calculate: </b>${esc(e.message)}</div>`}}
 const sel=$('method');Object.entries(M).reduce((G,[k,m])=>{let g=G[m.g];if(!g){g=G[m.g]=document.createElement('optgroup');g.label=m.g;sel.append(g)}g.append(new Option(m.l,k));return G},{});
 sel.onchange=pick;$('go').onclick=calc;pick();
-$('foot').innerHTML=`<b>Developed by ${APP.dev}</b><br><b>Please cite ${APP.name} in your article or thesis as:</b> ${esc(cite())}`;
+$('foot').innerHTML=`
+<b>Developed by ${APP.dev}</b><br>
+<b>Please cite ${APP.name} in your article or thesis as:</b><br>
+${esc(cite())}<br>
+<a href="https://doi.org/10.5281/zenodo.24925696"
+   target="_blank" rel="noopener noreferrer">
+   DOI: 10.5281/zenodo.24925696
+</a>`;
 </script></body></html>
