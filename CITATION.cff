@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-message: "If you use AJSamplePro, please cite this software."
-type: software
+message: "If you use this software, please cite it using the metadata below."
 title: "AJSamplePro: Medical Sample Size Calculator"
+type: software
+version: "1.1.0"
+doi: 10.5281/zenodo.24925696
 authors:
   - family-names: "Jadhav"
     given-names: "Abhijeet B"
-version: 1.0.0
-date-released: 2026-12-07
-url:"https://abhijeetjadhav10292.github.io/AJSamplePro/
+repository-code: "https://github.com/abhijeetjadhav10292/ajsamplepro"
+url: "https://abhijeetjadhav10292.github.io/ajsamplepro/"
+license: MIT
